@@ -1,0 +1,14 @@
+streamlit
+pandas
+fugashi
+unidic-lite
+lexical-diversity
+lexicalrichness
+plotly
+wordcloud
+openpyxl
+requests
+matplotlib
+numpy
+Pillow
+plotly
